@@ -3,7 +3,8 @@
 ## Deploy
 
 ```bash
-cd projects/p04-observability
+git clone https://github.com/hassanelsherif/observability-and-incident-response.git
+cd observability-and-incident-response
 docker-compose up -d
 docker-compose ps  # all services should show "Up"
 ```

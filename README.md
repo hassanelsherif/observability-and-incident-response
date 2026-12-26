@@ -36,7 +36,8 @@ breach. A controlled failure simulation exercises the full alert → detect → 
 ## Quick start
 
 ```bash
-cd projects/p04-observability
+git clone https://github.com/hassanelsherif/observability-and-incident-response.git
+cd observability-and-incident-response
 
 # Start all services
 docker-compose up -d
